@@ -6,7 +6,7 @@ toolchain go1.23.0
 
 require (
 	github.com/cblgh/plain v0.0.3
-	github.com/gomarkdown/markdown v0.0.0-20211212230626-5af6ad2f47df
+	github.com/gomarkdown/markdown v0.0.0-20260724235538-61af6e1e6971
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/sessions v1.2.1
 	github.com/komkom/toml v0.1.2
